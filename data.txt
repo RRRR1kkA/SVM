@@ -1,0 +1,5 @@
+# ===== 输入输出路径 =====
+network_path = "D:/SVM/DATAset/Netwowrks data.xlsx"
+input_path = "D:/SVM/DATAset/features.xlsx"
+output_path1 = "D:/SVM/testresultF.xlsx"
+output_path2 = "D:/SVM/testresult.xlsx"
